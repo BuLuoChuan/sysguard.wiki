@@ -4,7 +4,7 @@
 
 ## 1. 安装并启动
 
-按 [[Installation|安装指南]] 安装后，从应用菜单启动 SysGuard，或在终端以普通用户身份运行：
+按 [[安装指南|Installation]] 安装后，从应用菜单启动 SysGuard，或在终端以普通用户身份运行：
 
 ```bash
 sysguard
@@ -16,13 +16,13 @@ sysguard
 
 侧边栏包含系统概览、进程服务、磁盘、USB、网络、清理、内存交换、系统优化、安全中心和镜像源等页面。部分数据需要页面刷新或手动点击读取。
 
-初次使用建议先浏览系统概览和只读信息页面。变更系统设置前，先阅读 [[Features|功能说明]] 与 [[Permissions-and-Safety|安全注意事项]]。
+初次使用建议先浏览系统概览和只读信息页面。变更系统设置前，先阅读 [[功能说明|Features]] 与 [[安全注意事项|Permissions-and-Safety]]。
 
 ## 3. 理解管理员授权
 
 GUI 平时以普通用户运行。执行需要管理员权限的操作时，系统可能弹出 polkit 授权对话框。只有确认操作和目标无误后才输入管理员密码并授权；拒绝授权会导致该操作不执行。
 
-如果没有弹出对话框，见 [[FAQ|常见问题]]。
+如果没有弹出对话框，见 [[常见问题|FAQ]]。
 
 ## 4. 先确认目标，再执行变更
 
@@ -36,10 +36,10 @@ GUI 平时以普通用户运行。执行需要管理员权限的操作时，系�
 
 ## 5. 获取帮助与反馈
 
-- 安装问题：[[Installation|安装指南]]
-- 功能与已知限制：[[Features|功能说明]]
-- 风险和配置恢复：[[Permissions-and-Safety|权限模型与安全注意事项]]
-- 问题排查：[[FAQ|常见问题]]
+- 安装问题：[[安装指南|Installation]]
+- 功能与已知限制：[[功能说明|Features]]
+- 风险和配置恢复：[[权限模型与安全注意事项|Permissions-and-Safety]]
+- 问题排查：[[常见问题|FAQ]]
 - [提交功能建议](https://github.com/BuLuoChuan/sysguard/issues/new?template=feature_request.yml)
 - [报告软件问题](https://github.com/BuLuoChuan/sysguard/issues/new/choose)
 

@@ -56,7 +56,7 @@ sudo apt-get -f install
 
 ## 如何卸载？
 
-按安装来源使用相应包管理器卸载，或在完整源码目录运行 `sudo ./install.sh --uninstall`。详见 [[Installation|安装指南]]。
+按安装来源使用相应包管理器卸载，或在完整源码目录运行 `sudo ./install.sh --uninstall`。详见 [[安装指南|Installation]]。
 
 ## 如何报告 Bug 或建议功能？
 

@@ -115,4 +115,4 @@ sudo pacman -R sysguard
 sudo ./install.sh --uninstall
 ```
 
-卸载前请检查由你手动创建或修改的系统配置。有关功能回滚方式见 [[Permissions-and-Safety|权限模型与安全注意事项]]。
+卸载前请检查由你手动创建或修改的系统配置。有关功能回滚方式见 [[权限模型与安全注意事项|Permissions-and-Safety]]。

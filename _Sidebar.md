@@ -1,11 +1,11 @@
 **SysGuard Wiki**
 
-* [[Home|首页]]
-* [[Installation|安装指南]]
-* [[Quick-Start|快速入门]]
-* [[Features|功能说明]]
-* [[Permissions-and-Safety|权限与安全]]
-* [[FAQ|常见问题]]
+* [[首页|Home]]
+* [[安装指南|Installation]]
+* [[快速入门|Quick-Start]]
+* [[功能说明|Features]]
+* [[权限与安全|Permissions-and-Safety]]
+* [[常见问题|FAQ]]
 
 **其他**
 

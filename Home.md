@@ -7,11 +7,11 @@ SysGuard 是面向 Linux 桌面的系统管理与优化工具，提供系统概�
 
 ## 快速导航
 
-- [[Installation|安装指南]]：下载与安装 deb、rpm、源码脚本或 Arch 包
-- [[Quick-Start|快速入门]]：启动、授权与首次使用
-- [[Features|功能说明]]：各功能页说明与已知限制
-- [[Permissions-and-Safety|权限模型与安全注意事项]]：pkexec 权限、磁盘规则与风险操作
-- [[FAQ|常见问题]]：常见故障与排查办法
+- [[安装指南|Installation]]：下载与安装 deb、rpm、源码脚本或 Arch 包
+- [[快速入门|Quick-Start]]：启动、授权与首次使用
+- [[功能说明|Features]]：各功能页说明与已知限制
+- [[权限模型与安全注意事项|Permissions-and-Safety]]：pkexec 权限、磁盘规则与风险操作
+- [[常见问题|FAQ]]：常见故障与排查办法
 
 ## 下载
 
