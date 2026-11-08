@@ -1,6 +1,6 @@
 # SysGuard（系统管家）
 
-SysGuard 是面向 Linux 桌面的系统管理与优化工具，提供系统概览、进程与服务、磁盘与 USB、网络、清理、内存交换、系统优化、安全中心和软件源管理等功能。
+SysGuard 是面向 Linux 桌面的系统管理与优化工具。v1.2.1 Beta 提供 18 个功能页面，按 7 个类别分组，涵盖系统概览、进程与服务、磁盘检修、磁盘空间、USB、网络、清理、软件修复、内存交换、系统优化、启动分析、定时任务、电源、资源告警、日志诊断、软件源、安全和中文环境。
 
 > [!WARNING]
 > **测试版（Beta）**：目前版本尚未经过完整测试，可能存在缺陷或兼容性问题。请只在测试环境中使用，不要用于生产环境。涉及磁盘、文件、网络或系统配置的操作可能造成数据丢失或系统异常；操作前请确认目标并备份重要数据。
@@ -15,7 +15,7 @@ SysGuard 是面向 Linux 桌面的系统管理与优化工具，提供系统概�
 
 ## 下载
 
-前往 [v1.0.0-beta.1 Release](https://github.com/BuLuoChuan/sysguard/releases/tag/v1.0.0-beta.1) 下载 deb / rpm、源码归档及安装脚本，并在安装前阅读发布说明和校验文件 `SHA256SUMS`。
+前往 [v1.2.1 Beta Release](https://github.com/BuLuoChuan/sysguard/releases/tag/v1.2.1-beta.1) 下载 deb / rpm、源码归档及安装脚本，并在安装前阅读发布说明和校验文件 `SHA256SUMS`。
 
 ## 环境与运行
 

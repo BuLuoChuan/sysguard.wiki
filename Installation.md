@@ -4,7 +4,7 @@
 
 ## 下载
 
-从 [v1.0.0-beta.1 Release](https://github.com/BuLuoChuan/sysguard/releases/tag/v1.0.0-beta.1) 下载适合发行版的安装包。该 Release 还提供源码归档、`install.sh` 和 `SHA256SUMS`。
+从 [v1.2.1 Beta Release](https://github.com/BuLuoChuan/sysguard/releases/tag/v1.2.1-beta.1) 下载适合发行版的安装包。该 Release 还提供源码归档、`install.sh` 和 `SHA256SUMS`。
 
 验证下载文件的校验和（在下载文件所在目录执行）：
 
@@ -16,16 +16,16 @@ sha256sum -c SHA256SUMS
 
 ## Debian / Ubuntu（deb）
 
-下载 `sysguard_1.0.0_all.deb` 后执行：
+下载 `sysguard_1.2.1_all.deb` 后执行：
 
 ```bash
-sudo apt install ./sysguard_1.0.0_all.deb
+sudo apt install ./sysguard_1.2.1_all.deb
 ```
 
 也可以使用 `dpkg`：
 
 ```bash
-sudo dpkg -i sysguard_1.0.0_all.deb
+sudo dpkg -i sysguard_1.2.1_all.deb
 sudo apt-get -f install
 ```
 
@@ -33,22 +33,22 @@ sudo apt-get -f install
 
 ## Fedora / RHEL 系（RPM）
 
-下载 `sysguard-1.0.0-1.noarch.rpm` 后执行：
+下载 `sysguard-1.2.1-1.noarch.rpm` 后执行：
 
 ```bash
-sudo dnf install ./sysguard-1.0.0-1.noarch.rpm
+sudo dnf install ./sysguard-1.2.1-1.noarch.rpm
 ```
 
 在较旧的系统上可用 `yum` 或 `rpm`，但这些命令可能不会自动解决所有依赖：
 
 ```bash
-sudo rpm -ivh sysguard-1.0.0-1.noarch.rpm
+sudo rpm -ivh sysguard-1.2.1-1.noarch.rpm
 ```
 
 ## openSUSE
 
 ```bash
-sudo zypper install ./sysguard-1.0.0-1.noarch.rpm
+sudo zypper install ./sysguard-1.2.1-1.noarch.rpm
 ```
 
 ## Arch Linux / Manjaro（PKGBUILD）
@@ -68,7 +68,7 @@ makepkg -si
 源码安装会将程序文件放入系统路径，需要 root 权限。下载并解压源码归档，进入解压后的 `sysguard` 项目目录：
 
 ```bash
-tar -xzf sysguard-1.0.0-beta.1-source.tar.gz
+tar -xzf sysguard-1.2.1-beta.1-source.tar.gz
 cd sysguard
 sudo ./install.sh
 ```

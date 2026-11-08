@@ -10,5 +10,5 @@
 **其他**
 
 * [源码仓库](https://github.com/BuLuoChuan/sysguard)
-* [测试版下载](https://github.com/BuLuoChuan/sysguard/releases/tag/v1.0.0-beta.1)
+* [测试版下载](https://github.com/BuLuoChuan/sysguard/releases/tag/v1.2.1-beta.1)
 * [提交功能建议](https://github.com/BuLuoChuan/sysguard/issues/new?template=feature_request.yml)
